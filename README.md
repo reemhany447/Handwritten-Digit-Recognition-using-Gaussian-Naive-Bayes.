@@ -1,4 +1,4 @@
-![Project Banner](assets/banner.png)
+![Project Banner](Neon%20Handwritten%20Digit%20Recognition%20Banner.png)
 
 # Handwritten Digit Recognition using Gaussian Naive Bayes
 

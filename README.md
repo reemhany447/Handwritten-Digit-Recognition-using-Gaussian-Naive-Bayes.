@@ -1,0 +1,2 @@
+# Handwritten-Digit-Recognition-using-Gaussian-Naive-Bayes.
+Handwritten Digit Recognition using Gaussian Naive Bayes Developed a Machine Learning project using Python and Scikit-learn to recognize handwritten digits (0–9) from image data. The project uses the load_digits() dataset, where each image is represented by 64pixel values(8×8 pixels) Implemented the Gaussian Naive Bayes algorithm to train the model

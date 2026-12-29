@@ -1,4 +1,4 @@
-# Handwritten-Digit-Recognition-using-Gaussian-Naive-Bayes.
+![Project Banner](assets/banner.png)
 
 # Handwritten Digit Recognition using Gaussian Naive Bayes
 

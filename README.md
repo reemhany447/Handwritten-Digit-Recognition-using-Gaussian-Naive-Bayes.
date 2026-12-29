@@ -20,6 +20,15 @@ The main objective of this project is to:
 - Learn how to prepare data and evaluate a classification model.
 - Explore how pixel values can be used as input features for prediction.
 
+## Project Workflow
+
+1. Load the Digits dataset using Scikit-learn.
+2. Explore and prepare the dataset.
+3. Split the data into 80% training and 20% testing.
+4. Train Gaussian Naive Bayes and Logistic Regression models.
+5. Predict handwritten digits using both models.
+6. Evaluate and compare model performance using accuracy.
+
 ## Dataset
 
 This project uses the **Digits Dataset** provided by Scikit-learn through the `load_digits()` function.

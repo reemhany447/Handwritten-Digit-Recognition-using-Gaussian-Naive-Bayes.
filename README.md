@@ -1,2 +1,112 @@
 # Handwritten-Digit-Recognition-using-Gaussian-Naive-Bayes.
-Handwritten Digit Recognition using Gaussian Naive Bayes Developed a Machine Learning project using Python and Scikit-learn to recognize handwritten digits (0–9) from image data. The project uses the load_digits() dataset, where each image is represented by 64pixel values(8×8 pixels) Implemented the Gaussian Naive Bayes algorithm to train the model
+
+# Handwritten Digit Recognition using Gaussian Naive Bayes
+
+## About the Project
+
+This project is a Machine Learning application that recognizes handwritten digits (0–9) using the Gaussian Naive Bayes classification algorithm.
+
+The project is developed using Python and Scikit-learn. It uses the built-in Digits dataset to train a machine learning model that can identify handwritten numbers based on their pixel values.
+
+Each digit image is represented by 64 numerical features corresponding to an 8×8 pixel image.
+
+## Project Objective
+
+The main objective of this project is to:
+
+- Understand the fundamentals of Machine Learning classification.
+- Apply the Gaussian Naive Bayes algorithm to a real dataset.
+- Train a model to recognize handwritten digits from image data.
+- Learn how to prepare data and evaluate a classification model.
+- Explore how pixel values can be used as input features for prediction.
+
+## Dataset
+
+This project uses the **Digits Dataset** provided by Scikit-learn through the `load_digits()` function.
+
+**Dataset Information:**
+
+- **Number of Classes:** 10 (digits 0–9).
+- **Image Dimensions:** 8 × 8 pixels.
+- **Number of Features:** 64 pixel values.
+- **Target:** The handwritten digit represented by each image.
+- **Data Type:** Numerical pixel values.
+
+Each image is converted into 64 numerical values that represent its pixel intensity. These values are used as input features to train the classification model.
+
+## Algorithm Used: Gaussian Naive Bayes
+
+The project uses the **Gaussian Naive Bayes (GaussianNB)** algorithm, a probabilistic Machine Learning classification algorithm based on Bayes' Theorem.
+
+Gaussian Naive Bayes assumes that the features follow a Gaussian (Normal) distribution.
+
+The model learns the statistical distribution of pixel values for each digit class and uses probability calculations to predict the most likely digit.
+
+**Why Gaussian Naive Bayes?**
+
+- Simple and easy to implement.
+- Based on probability and statistical concepts.
+- Suitable for numerical features.
+- Provides a good introduction to classification algorithms.
+
+## Technologies Used
+
+The following tools and libraries are used in this project:
+
+- **Python:** Main programming language.
+- **Scikit-learn:** Loading the dataset and building the Machine Learning model.
+- **NumPy:** Working with numerical data and arrays.
+- **Matplotlib:** Visualizing digit images and data.
+- **Jupyter Notebook:** Writing, running, and documenting the project.
+
+## How to Run
+
+Follow these steps to run the project on your computer.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/reemhany447/Handwritten-Digit-Recognition-using-Gaussian-Naive-Bayes.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd Handwritten-Digit-Recognition-using-Gaussian-Naive-Bayes
+```
+
+**3. Install the required libraries**
+
+```bash
+pip install numpy matplotlib scikit-learn notebook
+```
+
+**4. Open Jupyter Notebook**
+
+```bash
+jupyter notebook
+```
+
+**5. Open the project notebook**
+
+Open `machine learning.ipynb` and run the notebook cells to explore the dataset, train the model, and make predictions.
+
+## Results
+
+The project demonstrates how a Gaussian Naive Bayes model can be trained to classify handwritten digit images (0–9) using their pixel values.
+
+The notebook includes the dataset preparation, model training, and prediction process.
+
+**Model evaluation metrics and numerical results can be added here after running the notebook.**
+
+## Author
+
+**Reem Hany**
+
+Computer Science Student | Aspiring AI & Machine Learning Engineer
+
+[GitHub Profile](https://github.com/reemhany447)
+
+---
+
+*This project was developed as part of my learning journey in Machine Learning and Artificial Intelligence.*

@@ -34,20 +34,20 @@ This project uses the **Digits Dataset** provided by Scikit-learn through the `l
 
 Each image is converted into 64 numerical values that represent its pixel intensity. These values are used as input features to train the classification model.
 
-## Algorithm Used: Gaussian Naive Bayes
 
-The project uses the **Gaussian Naive Bayes (GaussianNB)** algorithm, a probabilistic Machine Learning classification algorithm based on Bayes' Theorem.
+## Algorithms Used
 
-Gaussian Naive Bayes assumes that the features follow a Gaussian (Normal) distribution.
+This project implements and compares two Machine Learning classification algorithms:
 
-The model learns the statistical distribution of pixel values for each digit class and uses probability calculations to predict the most likely digit.
+### 1. Gaussian Naive Bayes
 
-**Why Gaussian Naive Bayes?**
+Gaussian Naive Bayes is a probabilistic classification algorithm based on Bayes' Theorem. It assumes that numerical features follow a Gaussian (Normal) distribution.
 
-- Simple and easy to implement.
-- Based on probability and statistical concepts.
-- Suitable for numerical features.
-- Provides a good introduction to classification algorithms.
+### 2. Logistic Regression
+
+Logistic Regression is a classification algorithm that estimates the probability of a sample belonging to a particular class.
+
+Both algorithms were trained and evaluated using the same training and testing datasets to compare their performance.
 
 ## Technologies Used
 
@@ -93,19 +93,38 @@ Open `machine learning.ipynb` and run the notebook cells to explore the dataset,
 
 ## Results
 
-The project demonstrates how a Gaussian Naive Bayes model can be trained to classify handwritten digit images (0–9) using their pixel values.
 
-The notebook includes the dataset preparation, model training, and prediction process.
+## Results
 
-**Model evaluation metrics and numerical results can be added here after running the notebook.**
+Two Machine Learning models were trained and evaluated using the Digits dataset.
+
+### Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Gaussian Naive Bayes | 81.11% |
+| Logistic Regression | 95.83% |
+
+### Comparison
+
+Logistic Regression achieved higher accuracy than Gaussian Naive Bayes on the test dataset.
+
+These results demonstrate how different classification algorithms can perform differently on the same dataset.
+
+### Conclusion
+
+Through this project, I learned how to:
+
+- Load and explore a real-world dataset.
+- Prepare features and target variables.
+- Split data into training and testing sets.
+- Train Gaussian Naive Bayes and Logistic Regression models.
+- Evaluate model performance using accuracy.
+- Compare different Machine Learning algorithms.
 
 ## Author
 
 **Reem Hany**
-
-Computer Science Student | Aspiring AI & Machine Learning Engineer
-
-[GitHub Profile](https://github.com/reemhany447)
 
 ---
 
